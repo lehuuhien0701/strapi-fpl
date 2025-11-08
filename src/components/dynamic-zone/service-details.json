@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_dynamic_zone_service_details",
+  "info": {
+    "displayName": "ServiceDetails"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "details": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

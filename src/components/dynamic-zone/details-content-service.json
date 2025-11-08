@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_dynamic_zone_details_content_services",
+  "info": {
+    "displayName": "DetailsContentService"
+  },
+  "options": {},
+  "attributes": {
+    "details": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

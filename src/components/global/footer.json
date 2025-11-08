@@ -1,0 +1,89 @@
+{
+  "collectionName": "components_global_footers",
+  "info": {
+    "displayName": "Footer",
+    "icon": "apps",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "copyright": {
+      "type": "text"
+    },
+    "designed_developed_by": {
+      "type": "text"
+    },
+    "built_with": {
+      "type": "string"
+    },
+    "internal_links": {
+      "type": "component",
+      "component": "shared.link",
+      "repeatable": true
+    },
+    "policy_links": {
+      "type": "component",
+      "component": "shared.link",
+      "repeatable": true
+    },
+    "social_media_links": {
+      "type": "component",
+      "component": "shared.link",
+      "repeatable": true
+    },
+    "contact_title": {
+      "type": "string"
+    },
+    "contact_description": {
+      "type": "text"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "phone2": {
+      "type": "string"
+    },
+    "email": {
+      "type": "email"
+    },
+    "address": {
+      "type": "text"
+    },
+    "first_name_label": {
+      "type": "string"
+    },
+    "last_name_label": {
+      "type": "string"
+    },
+    "email_label": {
+      "type": "string"
+    },
+    "phone_label": {
+      "type": "string"
+    },
+    "message_label": {
+      "type": "string"
+    },
+    "accent_primary": {
+      "type": "text"
+    },
+    "linkmeta": {
+      "type": "string"
+    },
+    "logometa": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "social": {
+      "type": "component",
+      "component": "global.social",
+      "repeatable": true
+    }
+  }
+}

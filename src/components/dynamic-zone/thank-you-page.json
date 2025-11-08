@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_dynamic_zone_thank_you_pages",
+  "info": {
+    "displayName": "ThankYouPage"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "message": {
+      "type": "text"
+    },
+    "button_text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

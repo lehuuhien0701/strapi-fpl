@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_dynamic_zone_questions",
+  "info": {
+    "displayName": "Services"
+  },
+  "options": {},
+  "attributes": {
+    "servicedetails": {
+      "type": "component",
+      "component": "dynamic-zone.service-details",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_dynamic_zone_blogs",
+  "info": {
+    "displayName": "Blog"
+  },
+  "options": {},
+  "attributes": {
+    "layout": {
+      "type": "enumeration",
+      "enum": [
+        "DefaultGrid",
+        "PaginatedGrid"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "button_text": {
+      "type": "string"
+    },
+    "button_link": {
+      "type": "string"
+    },
+    "readmore": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

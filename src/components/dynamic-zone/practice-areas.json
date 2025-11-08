@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_dynamic_zone_practice_areas",
+  "info": {
+    "displayName": "PracticeAreas"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "button_title": {
+      "type": "string"
+    },
+    "boxtext1": {
+      "type": "text"
+    },
+    "boxtext2": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}
